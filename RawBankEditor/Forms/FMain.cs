@@ -188,6 +188,8 @@ public partial class FMain : ExForm
     {
         base.OnLoad(e);
         AppUpdates.CheckOnStartup(this, _bank.Config);
+        // schema podla rezimu Windows aj po jeho zmene za behu
+        SystemTheme.Follow(_bank.Session, this, UpdateMainUI);
 
         AppRegistry.RegisterJumpList();
 
