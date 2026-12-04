@@ -152,7 +152,6 @@ namespace RawBankEditor.Forms
             resources.ApplyResources(this.rtbText, "rtbText");
             this.rtbText.BorderColor = System.Drawing.Color.DimGray;
             this.rtbText.BorderStyle = System.Windows.Forms.BorderStyle.None;
-            this.rtbText.DefaultStyle = false;
             this.rtbText.DisabledBackColor = System.Drawing.SystemColors.Control;
             this.rtbText.DisabledBorderColor = System.Drawing.SystemColors.InactiveBorder;
             this.rtbText.DisabledForeColor = System.Drawing.SystemColors.GrayText;
