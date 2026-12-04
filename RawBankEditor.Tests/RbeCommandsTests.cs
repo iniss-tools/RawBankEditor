@@ -1,3 +1,4 @@
+using System.Globalization;
 using System.Xml;
 using System.Windows.Forms;
 using System.Xml.Serialization;
@@ -26,6 +27,28 @@ public class RbeCommandsTests
         Assert.HasCount(ids.Count, ids.Distinct().ToList());
         var shortcuts = RbeCommands.All.Where(c => c.DefaultKeys != Keys.None).Select(c => c.DefaultKeys).ToList();
         Assert.HasCount(shortcuts.Count, shortcuts.Distinct().ToList());
+    }
+
+    [TestMethod]
+    [DataRow("sk")]
+    [DataRow("cs")]
+    public void All_TextyVJazykuProgramuNieIdentifikatory(string culture)
+    {
+        // strom skratiek bez hlavneho okna (snimky dokumentacie) ukazuje texty z katalogu
+        var old = CultureInfo.CurrentUICulture;
+        try
+        {
+            CultureInfo.CurrentUICulture = CultureInfo.GetCultureInfo(culture);
+            foreach (var command in RbeCommands.All)
+            {
+                Assert.IsFalse(string.IsNullOrWhiteSpace(command.Text), command.Id);
+                Assert.AreNotEqual(command.Id, command.Text);
+            }
+        }
+        finally
+        {
+            CultureInfo.CurrentUICulture = old;
+        }
     }
 
     [TestMethod]

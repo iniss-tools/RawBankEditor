@@ -48,32 +48,35 @@ internal static class RbeCommands
     public static CommandInfo Pronunciation => new("Pronunciation", Resources.Cmd_Pronunciation, Shortcut.None);
 
     // prikazy bez predvolenej skratky; v prieskumniku a zozname skupin navyse platia pevne klavesy (F2, F5, Del, PageUp/PageDown)
-    public static CommandInfo ConvertSoundsToEwa => Fixed(nameof(ConvertSoundsToEwa));
-    public static CommandInfo ConvertSoundsToWav => Fixed(nameof(ConvertSoundsToWav));
-    public static CommandInfo ConvertLanguageToEwa => Fixed(nameof(ConvertLanguageToEwa));
-    public static CommandInfo ConvertLanguageToWav => Fixed(nameof(ConvertLanguageToWav));
-    public static CommandInfo ImportSounds => Fixed(nameof(ImportSounds));
-    public static CommandInfo ExportIniss2 => Fixed(nameof(ExportIniss2));
-    public static CommandInfo SetDefaultLanguage => Fixed(nameof(SetDefaultLanguage));
-    public static CommandInfo CheckRecordings => Fixed(nameof(CheckRecordings));
-    public static CommandInfo AddGroup => Fixed(nameof(AddGroup), Resources.Cmd_Group_Groups);
-    public static CommandInfo EditGroup => Fixed(nameof(EditGroup), Resources.Cmd_Group_Groups);
-    public static CommandInfo DeleteGroup => Fixed(nameof(DeleteGroup), Resources.Cmd_Group_Groups);
-    public static CommandInfo ConvertGroupToEwa => Fixed(nameof(ConvertGroupToEwa), Resources.Cmd_Group_Groups);
-    public static CommandInfo ConvertGroupToWav => Fixed(nameof(ConvertGroupToWav), Resources.Cmd_Group_Groups);
-    public static CommandInfo OpenInExplorer => Fixed(nameof(OpenInExplorer), Resources.Cmd_Group_Explorer);
-    public static CommandInfo PlayFile => Fixed(nameof(PlayFile), Resources.Cmd_Group_Explorer);
-    public static CommandInfo RenameFile => Fixed(nameof(RenameFile), Resources.Cmd_Group_Explorer);
-    public static CommandInfo DeleteFile => Fixed(nameof(DeleteFile), Resources.Cmd_Group_Explorer);
-    public static CommandInfo ConvertFilesToEwa => Fixed(nameof(ConvertFilesToEwa), Resources.Cmd_Group_Explorer);
-    public static CommandInfo ConvertFilesToWav => Fixed(nameof(ConvertFilesToWav), Resources.Cmd_Group_Explorer);
-    public static CommandInfo InfoApp => Fixed(nameof(InfoApp));
-    public static CommandInfo Updates => Fixed(nameof(Updates));
-    public static CommandInfo CheckUpdates => Fixed(nameof(CheckUpdates));
-    public static CommandInfo ShowLogs => Fixed(nameof(ShowLogs));
-    public static CommandInfo ReportBug => Fixed(nameof(ReportBug));
-    public static CommandInfo SuggestFeature => Fixed(nameof(SuggestFeature));
-    public static CommandInfo GenerateMissingFromErrors => Fixed(nameof(GenerateMissingFromErrors), Resources.Cmd_Group_Errors);
+    public static CommandInfo ConvertSoundsToEwa => new("ConvertSoundsToEwa", Resources.Cmd_ConvertSoundsToEwa, Shortcut.None);
+    public static CommandInfo ConvertSoundsToWav => new("ConvertSoundsToWav", Resources.Cmd_ConvertSoundsToWav, Shortcut.None);
+    public static CommandInfo ConvertLanguageToEwa => new("ConvertLanguageToEwa", Resources.Cmd_ConvertLanguageToEwa, Shortcut.None);
+    public static CommandInfo ConvertLanguageToWav => new("ConvertLanguageToWav", Resources.Cmd_ConvertLanguageToWav, Shortcut.None);
+    public static CommandInfo ImportSounds => new("ImportSounds", Resources.Cmd_ImportSounds, Shortcut.None);
+    public static CommandInfo ExportIniss2 => new("ExportIniss2", Resources.Cmd_ExportIniss2, Shortcut.None);
+    public static CommandInfo SetDefaultLanguage => new("SetDefaultLanguage", Resources.Cmd_SetDefaultLanguage, Shortcut.None);
+    public static CommandInfo CheckRecordings => new("CheckRecordings", Resources.Cmd_CheckRecordings, Shortcut.None);
+    public static CommandInfo AddGroup => new("AddGroup", Resources.Cmd_AddGroup, Shortcut.None, Resources.Cmd_Group_Groups);
+    public static CommandInfo EditGroup => new("EditGroup", Resources.Cmd_EditGroup, Shortcut.None, Resources.Cmd_Group_Groups);
+    public static CommandInfo DeleteGroup => new("DeleteGroup", Resources.Cmd_DeleteGroup, Shortcut.None, Resources.Cmd_Group_Groups);
+    public static CommandInfo ConvertGroupToEwa => new("ConvertGroupToEwa", Resources.Cmd_ConvertGroupToEwa, Shortcut.None, Resources.Cmd_Group_Groups);
+    public static CommandInfo ConvertGroupToWav => new("ConvertGroupToWav", Resources.Cmd_ConvertGroupToWav, Shortcut.None, Resources.Cmd_Group_Groups);
+    public static CommandInfo OpenInExplorer => new("OpenInExplorer", Resources.Cmd_OpenInExplorer, Shortcut.None, Resources.Cmd_Group_Explorer);
+    public static CommandInfo PlayFile => new("PlayFile", Resources.Cmd_PlayFile, Shortcut.None, Resources.Cmd_Group_Explorer);
+    public static CommandInfo RenameFile => new("RenameFile", Resources.Cmd_RenameFile, Shortcut.None, Resources.Cmd_Group_Explorer);
+    public static CommandInfo DeleteFile => new("DeleteFile", Resources.Cmd_DeleteFile, Shortcut.None, Resources.Cmd_Group_Explorer);
+    public static CommandInfo ConvertFilesToEwa => new("ConvertFilesToEwa", Resources.Cmd_ConvertFilesToEwa, Shortcut.None, Resources.Cmd_Group_Explorer);
+    public static CommandInfo ConvertFilesToWav => new("ConvertFilesToWav", Resources.Cmd_ConvertFilesToWav, Shortcut.None, Resources.Cmd_Group_Explorer);
+    public static CommandInfo GenerateMissingFromErrors =>
+        new("GenerateMissingFromErrors", Resources.Cmd_GenerateMissingFromErrors, Shortcut.None, Resources.Cmd_Group_Errors);
+
+    // ponuka Pomocnik: spolocne prikazy s textami z ToolsCore, O programe s textom polozky tohto programu
+    public static CommandInfo InfoApp => HelpCommands.InfoApp with { Text = Resources.Cmd_InfoApp };
+    public static CommandInfo Updates => new("Updates", Resources.Cmd_Updates, Shortcut.None);
+    public static CommandInfo CheckUpdates => HelpCommands.CheckUpdates;
+    public static CommandInfo ShowLogs => HelpCommands.ShowLogs;
+    public static CommandInfo ReportBug => HelpCommands.ReportBug;
+    public static CommandInfo SuggestFeature => HelpCommands.SuggestFeature;
 
     /// <summary>
     /// Vsetky prikazy hlavneho okna pre nastavenia skratiek (strom ich zoradi podla ponuky okna).
@@ -87,7 +90,4 @@ internal static class RbeCommands
         AddGroup, EditGroup, DeleteGroup, ConvertGroupToEwa, ConvertGroupToWav, OpenInExplorer, PlayFile, RenameFile, DeleteFile,
         ConvertFilesToEwa, ConvertFilesToWav, GenerateMissingFromErrors, InfoApp, Updates, CheckUpdates, ShowLogs, ReportBug, SuggestFeature
     ];
-
-    // text = identifikator: v strome skratiek sa ukaze text polozky, na ktoru je prikaz naviazany
-    private static CommandInfo Fixed(string id, string? group = null) => new(id, id, Shortcut.None, group);
 }

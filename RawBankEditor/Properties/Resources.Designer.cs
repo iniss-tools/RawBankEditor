@@ -3293,5 +3293,203 @@ namespace RawBankEditor.Properties {
                 return ResourceManager.GetString("Cmd_ResetLayout", resourceCulture);
             }
         }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Konvertovať vybrané zvuky na .EWA.
+        /// </summary>
+        internal static string Cmd_ConvertSoundsToEwa {
+            get {
+                return ResourceManager.GetString("Cmd_ConvertSoundsToEwa", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Konvertovať vybrané zvuky na .WAV.
+        /// </summary>
+        internal static string Cmd_ConvertSoundsToWav {
+            get {
+                return ResourceManager.GetString("Cmd_ConvertSoundsToWav", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Konvertovať zvuky v jazyku na .EWA.
+        /// </summary>
+        internal static string Cmd_ConvertLanguageToEwa {
+            get {
+                return ResourceManager.GetString("Cmd_ConvertLanguageToEwa", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Konvertovať zvuky v jazyku na .WAV.
+        /// </summary>
+        internal static string Cmd_ConvertLanguageToWav {
+            get {
+                return ResourceManager.GetString("Cmd_ConvertLanguageToWav", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Importovať zvuky z tabuľky.
+        /// </summary>
+        internal static string Cmd_ImportSounds {
+            get {
+                return ResourceManager.GetString("Cmd_ImportSounds", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Exportovať jazyk pre INISS2.
+        /// </summary>
+        internal static string Cmd_ExportIniss2 {
+            get {
+                return ResourceManager.GetString("Cmd_ExportIniss2", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Nastaviť ako predvolený jazyk.
+        /// </summary>
+        internal static string Cmd_SetDefaultLanguage {
+            get {
+                return ResourceManager.GetString("Cmd_SetDefaultLanguage", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Skontrolovať nahrávky.
+        /// </summary>
+        internal static string Cmd_CheckRecordings {
+            get {
+                return ResourceManager.GetString("Cmd_CheckRecordings", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Pridať skupinu.
+        /// </summary>
+        internal static string Cmd_AddGroup {
+            get {
+                return ResourceManager.GetString("Cmd_AddGroup", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Upraviť skupinu.
+        /// </summary>
+        internal static string Cmd_EditGroup {
+            get {
+                return ResourceManager.GetString("Cmd_EditGroup", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Odstrániť skupinu.
+        /// </summary>
+        internal static string Cmd_DeleteGroup {
+            get {
+                return ResourceManager.GetString("Cmd_DeleteGroup", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Konvertovať skupinu na .EWA.
+        /// </summary>
+        internal static string Cmd_ConvertGroupToEwa {
+            get {
+                return ResourceManager.GetString("Cmd_ConvertGroupToEwa", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Konvertovať skupinu na .WAV.
+        /// </summary>
+        internal static string Cmd_ConvertGroupToWav {
+            get {
+                return ResourceManager.GetString("Cmd_ConvertGroupToWav", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Otvoriť v prieskumníkovi.
+        /// </summary>
+        internal static string Cmd_OpenInExplorer {
+            get {
+                return ResourceManager.GetString("Cmd_OpenInExplorer", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Prehrať zvuk.
+        /// </summary>
+        internal static string Cmd_PlayFile {
+            get {
+                return ResourceManager.GetString("Cmd_PlayFile", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Premenovať súbor.
+        /// </summary>
+        internal static string Cmd_RenameFile {
+            get {
+                return ResourceManager.GetString("Cmd_RenameFile", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Odstrániť súbor.
+        /// </summary>
+        internal static string Cmd_DeleteFile {
+            get {
+                return ResourceManager.GetString("Cmd_DeleteFile", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Konvertovať súbory na .EWA.
+        /// </summary>
+        internal static string Cmd_ConvertFilesToEwa {
+            get {
+                return ResourceManager.GetString("Cmd_ConvertFilesToEwa", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Konvertovať súbory na .WAV.
+        /// </summary>
+        internal static string Cmd_ConvertFilesToWav {
+            get {
+                return ResourceManager.GetString("Cmd_ConvertFilesToWav", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Vygenerovať chýbajúce nahrávky hlasom AI.
+        /// </summary>
+        internal static string Cmd_GenerateMissingFromErrors {
+            get {
+                return ResourceManager.GetString("Cmd_GenerateMissingFromErrors", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Informácie o programe.
+        /// </summary>
+        internal static string Cmd_InfoApp {
+            get {
+                return ResourceManager.GetString("Cmd_InfoApp", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Poznámky k aktualizáciám.
+        /// </summary>
+        internal static string Cmd_Updates {
+            get {
+                return ResourceManager.GetString("Cmd_Updates", resourceCulture);
+            }
+        }
     }
 }

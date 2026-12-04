@@ -1283,4 +1283,70 @@ Text: {3}</value>
   <data name="Cmd_ResetLayout" xml:space="preserve">
     <value>Obnoviť rozloženie okna</value>
   </data>
+  <data name="Cmd_ConvertSoundsToEwa" xml:space="preserve">
+    <value>Konvertovať vybrané zvuky na .EWA</value>
+  </data>
+  <data name="Cmd_ConvertSoundsToWav" xml:space="preserve">
+    <value>Konvertovať vybrané zvuky na .WAV</value>
+  </data>
+  <data name="Cmd_ConvertLanguageToEwa" xml:space="preserve">
+    <value>Konvertovať zvuky v jazyku na .EWA</value>
+  </data>
+  <data name="Cmd_ConvertLanguageToWav" xml:space="preserve">
+    <value>Konvertovať zvuky v jazyku na .WAV</value>
+  </data>
+  <data name="Cmd_ImportSounds" xml:space="preserve">
+    <value>Importovať zvuky z tabuľky</value>
+  </data>
+  <data name="Cmd_ExportIniss2" xml:space="preserve">
+    <value>Exportovať jazyk pre INISS2</value>
+  </data>
+  <data name="Cmd_SetDefaultLanguage" xml:space="preserve">
+    <value>Nastaviť ako predvolený jazyk</value>
+  </data>
+  <data name="Cmd_CheckRecordings" xml:space="preserve">
+    <value>Skontrolovať nahrávky</value>
+  </data>
+  <data name="Cmd_AddGroup" xml:space="preserve">
+    <value>Pridať skupinu</value>
+  </data>
+  <data name="Cmd_EditGroup" xml:space="preserve">
+    <value>Upraviť skupinu</value>
+  </data>
+  <data name="Cmd_DeleteGroup" xml:space="preserve">
+    <value>Odstrániť skupinu</value>
+  </data>
+  <data name="Cmd_ConvertGroupToEwa" xml:space="preserve">
+    <value>Konvertovať skupinu na .EWA</value>
+  </data>
+  <data name="Cmd_ConvertGroupToWav" xml:space="preserve">
+    <value>Konvertovať skupinu na .WAV</value>
+  </data>
+  <data name="Cmd_OpenInExplorer" xml:space="preserve">
+    <value>Otvoriť v prieskumníkovi</value>
+  </data>
+  <data name="Cmd_PlayFile" xml:space="preserve">
+    <value>Prehrať zvuk</value>
+  </data>
+  <data name="Cmd_RenameFile" xml:space="preserve">
+    <value>Premenovať súbor</value>
+  </data>
+  <data name="Cmd_DeleteFile" xml:space="preserve">
+    <value>Odstrániť súbor</value>
+  </data>
+  <data name="Cmd_ConvertFilesToEwa" xml:space="preserve">
+    <value>Konvertovať súbory na .EWA</value>
+  </data>
+  <data name="Cmd_ConvertFilesToWav" xml:space="preserve">
+    <value>Konvertovať súbory na .WAV</value>
+  </data>
+  <data name="Cmd_GenerateMissingFromErrors" xml:space="preserve">
+    <value>Vygenerovať chýbajúce nahrávky hlasom AI</value>
+  </data>
+  <data name="Cmd_InfoApp" xml:space="preserve">
+    <value>Informácie o programe</value>
+  </data>
+  <data name="Cmd_Updates" xml:space="preserve">
+    <value>Poznámky k aktualizáciám</value>
+  </data>
 </root>
