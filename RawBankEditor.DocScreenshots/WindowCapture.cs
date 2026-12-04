@@ -13,6 +13,7 @@ internal static partial class WindowCapture
     private const int DwmwaExtendedFrameBounds = 9;
     private const int DwmwaWindowCornerPreference = 33;
     private const int DwmwcpDoNotRound = 1;
+    private const int WmNcActivate = 0x0086;
 
     public static void Save(Form form, string file)
     {
@@ -26,6 +27,8 @@ internal static partial class WindowCapture
         var hwnd = form.Handle;
         var corner = DwmwcpDoNotRound;
         _ = DwmSetWindowAttribute(hwnd, DwmwaWindowCornerPreference, ref corner, sizeof(int));
+        // harness spusteny z konzoly nedostane popredie - titulok a menu by boli neaktivne (sede), snimka ma aktivne okno
+        _ = SendMessage(hwnd, WmNcActivate, 1, IntPtr.Zero);
         Pump.Events();
 
         GetWindowRect(hwnd, out var window);
@@ -92,6 +95,9 @@ internal static partial class WindowCapture
         public readonly int Width => Right - Left;
         public readonly int Height => Bottom - Top;
     }
+
+    [LibraryImport("user32.dll", EntryPoint = "SendMessageW")]
+    private static partial IntPtr SendMessage(IntPtr hwnd, int msg, nint wParam, IntPtr lParam);
 
     [LibraryImport("user32.dll")]
     [return: MarshalAs(UnmanagedType.Bool)]
