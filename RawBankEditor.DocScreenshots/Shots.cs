@@ -181,7 +181,7 @@ internal sealed partial class Shots(Program.Options options, string theme, List<
     }
 
     /// <summary>
-    /// Správy zoznamu chýb po načítaní banky - ukážková banka má mať práve tri zámerné.
+    /// Správy panela Problémy po načítaní banky - ukážková banka má mať práve tri zámerné.
     /// </summary>
     private void LogMessages(FMain main)
     {
@@ -189,7 +189,7 @@ internal sealed partial class Shots(Program.Options options, string theme, List<
             return;
 
         foreach (var message in Program.Bank.Project!.Messages[main.CurrentLanguage!])
-            log.Add($"  zoznam chýb: {message.Code}: {message.Message}");
+            log.Add($"  problémy: {message.Code}: {message.Message}");
     }
 
     /// <summary>

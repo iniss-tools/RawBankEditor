@@ -10,7 +10,7 @@ namespace RawBankEditor.DocScreenshots;
 /// generované tóny s dĺžkou podľa textu, stanice a názvy vlakov vo formáte .EWA, ostatné .WAV.
 /// </summary>
 /// <remarks>
-/// Banka má zámerne tri nezrovnalosti, aby zoznam chýb nebol prázdny: zvuk bez súboru, súbor bez zvuku
+/// Banka má zámerne tri nezrovnalosti, aby panel Problémy nebol prázdny: zvuk bez súboru, súbor bez zvuku
 /// a prázdnu skupinu.
 /// </remarks>
 internal static class DemoBank

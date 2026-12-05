@@ -3223,7 +3223,7 @@ namespace RawBankEditor.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Zoznam chýb.
+        ///   Looks up a localized string similar to Problémy.
         /// </summary>
         internal static string Cmd_Group_Errors {
             get {
@@ -3250,7 +3250,7 @@ namespace RawBankEditor.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Zoznam chýb.
+        ///   Looks up a localized string similar to Problémy.
         /// </summary>
         internal static string Panel_Errors {
             get {
@@ -3277,7 +3277,7 @@ namespace RawBankEditor.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Zobraziť panel Zoznam chýb.
+        ///   Looks up a localized string similar to Zobraziť panel Problémy.
         /// </summary>
         internal static string Cmd_ShowErrors {
             get {

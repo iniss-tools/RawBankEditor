@@ -743,7 +743,7 @@ INISS2 potrebuje práve jeden predvolený jazyk. Pri exporte ostatných jazykov 
   <data name="CheckRecordings_Found" xml:space="preserve">
     <value>{0} z {1} zvukov má nahrávku, ktorá nezodpovedá údajom v banke.
 
-Aktualizovať MD5 a dĺžku všetkých? Pri odpovedi Nie ostanú v zozname chýb.</value>
+Aktualizovať MD5 a dĺžku všetkých? Pri odpovedi Nie ostanú v paneli Problémy.</value>
   </data>
   <data name="Msg_RecordingChanged" xml:space="preserve">
     <value>Nahrávka zvuku {0} nezodpovedá údajom v banke</value>
@@ -1260,7 +1260,7 @@ Text: {3}</value>
     <value>Prieskumník súborov</value>
   </data>
   <data name="Cmd_Group_Errors" xml:space="preserve">
-    <value>Zoznam chýb</value>
+    <value>Problémy</value>
   </data>
   <data name="Panel_Groups" xml:space="preserve">
     <value>Skupiny zvukov</value>
@@ -1269,7 +1269,7 @@ Text: {3}</value>
     <value>Prieskumník súborov</value>
   </data>
   <data name="Panel_Errors" xml:space="preserve">
-    <value>Zoznam chýb</value>
+    <value>Problémy</value>
   </data>
   <data name="Cmd_ShowGroups" xml:space="preserve">
     <value>Zobraziť panel Skupiny zvukov</value>
@@ -1278,7 +1278,7 @@ Text: {3}</value>
     <value>Zobraziť panel Prieskumník súborov</value>
   </data>
   <data name="Cmd_ShowErrors" xml:space="preserve">
-    <value>Zobraziť panel Zoznam chýb</value>
+    <value>Zobraziť panel Problémy</value>
   </data>
   <data name="Cmd_ResetLayout" xml:space="preserve">
     <value>Obnoviť rozloženie okna</value>

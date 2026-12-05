@@ -4,7 +4,7 @@ using ToolsCore.Tools;
 
 namespace RawBankEditor.Forms;
 
-// ukotvitelne panely (ExDockManager): zvuky skupiny v dokumente, skupiny a prieskumnik suborov vlavo, zoznam chyb dole
+// ukotvitelne panely (ExDockManager): zvuky skupiny v dokumente, skupiny a prieskumnik suborov vlavo, panel Problemy dole
 public partial class FMain
 {
     // kluce panelov v ulozenom rozlozeni (config.xml) - nemenit
