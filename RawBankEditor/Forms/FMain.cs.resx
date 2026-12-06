@@ -348,41 +348,11 @@
   <data name="cmiConvertSoundsToWav.Text" xml:space="preserve">
     <value>Převést zvuky na .WAV</value>
   </data>
-  <data name="tsbErrors.Text" xml:space="preserve">
-    <value>0 chyb</value>
-  </data>
-  <data name="tsbWarnings.Text" xml:space="preserve">
-    <value>0 upozornění</value>
-  </data>
-  <data name="tsbInfos.Text" xml:space="preserve">
-    <value>0 zpráv</value>
-  </data>
-  <data name="tsbResolveProblem.Text" xml:space="preserve">
-    <value>Vyřešit</value>
-  </data>
-  <data name="tsbHighlightProblem.Text" xml:space="preserve">
-    <value>Zvýraznit problém</value>
-  </data>
-  <data name="cMsgType.HeaderText" xml:space="preserve">
-    <value>Typ</value>
-  </data>
-  <data name="cMsgCode.HeaderText" xml:space="preserve">
-    <value>Kód</value>
-  </data>
-  <data name="cMessage.HeaderText" xml:space="preserve">
-    <value>Zpráva</value>
-  </data>
-  <data name="cMsgResolve.HeaderText" xml:space="preserve">
-    <value>Řešení</value>
-  </data>
-  <data name="cMsgPath.HeaderText" xml:space="preserve">
-    <value>Cesta</value>
-  </data>
   <data name="cmiHighlightProblem.Text" xml:space="preserve">
-    <value>Zvýraznit chybu</value>
+    <value>Přejít na místo</value>
   </data>
   <data name="cmiResolveProblem.Text" xml:space="preserve">
-    <value>Vyřešit</value>
+    <value>Opravit</value>
   </data>
   <data name="mmErrors.ToolTipText" xml:space="preserve">
     <value>Zavřít</value>

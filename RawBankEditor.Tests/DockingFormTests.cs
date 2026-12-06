@@ -6,6 +6,7 @@ using RawBankEditor.Services;
 using RawBankEditor.XML;
 using ToolsCore;
 using ToolsCore.Commands;
+using ToolsCore.Forms.Problems;
 using ToolsCore.Tools;
 using ToolsCore.XML;
 
@@ -68,7 +69,7 @@ public sealed class DockingFormTests
         CollectionAssert.AreEqual(new[] { "Groups", "Explorer", "Errors" }, Dock(form).Panels.Select(panel => panel.Key).ToArray());
         Assert.AreSame(Panel(form, "Groups"), Field<DataGridView>(form, "dgvGroups").Parent);
         Assert.AreSame(Panel(form, "Explorer"), Field<ToolStrip>(form, "toolStripExplorer").Parent);
-        Assert.AreSame(Panel(form, "Errors"), Field<DataGridView>(form, "dgvErrors").Parent);
+        Assert.AreSame(Panel(form, "Errors"), Field<ProblemsView>(form, "_problemsView").Parent);
         Assert.AreSame(Dock(form).Document, Field<DataGridView>(form, "dgvSounds").Parent);
         Assert.AreEqual((ExDockSide.Left, ExDockSide.Left, ExDockSide.Bottom),
             (Panel(form, "Groups").Side, Panel(form, "Explorer").Side, Panel(form, "Errors").Side));

@@ -142,24 +142,8 @@ namespace RawBankEditor.Properties {
                 return ((System.Drawing.Bitmap)(obj));
             }
         }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Chyba.
-        /// </summary>
-        internal static string RError {
-            get {
-                return ResourceManager.GetString("RError", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Informácia.
-        /// </summary>
-        internal static string RInfo {
-            get {
-                return ResourceManager.GetString("RInfo", resourceCulture);
-            }
-        }
+
+
         
         /// <summary>
         ///   Looks up a localized string similar to Otázka.
@@ -169,15 +153,7 @@ namespace RawBankEditor.Properties {
                 return ResourceManager.GetString("RQuestion", resourceCulture);
             }
         }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Upozornenie.
-        /// </summary>
-        internal static string RWarning {
-            get {
-                return ResourceManager.GetString("RWarning", resourceCulture);
-            }
-        }
+
 
         
         /// <summary>
@@ -334,7 +310,7 @@ namespace RawBankEditor.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Zvýrazniť problém.
+        ///   Looks up a localized string similar to Prejsť na miesto.
         /// </summary>
         internal static string Cmd_HighlightProblem {
             get {
@@ -343,7 +319,7 @@ namespace RawBankEditor.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Vyriešiť problém.
+        ///   Looks up a localized string similar to Opraviť problém.
         /// </summary>
         internal static string Cmd_ResolveProblem {
             get {
@@ -557,24 +533,8 @@ namespace RawBankEditor.Properties {
                 return ResourceManager.GetString("FMain_Count_Errors", resourceCulture);
             }
         }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to upozornenie|upozornenia|upozornení.
-        /// </summary>
-        internal static string FMain_Count_Warnings {
-            get {
-                return ResourceManager.GetString("FMain_Count_Warnings", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to správa|správy|správ.
-        /// </summary>
-        internal static string FMain_Count_Infos {
-            get {
-                return ResourceManager.GetString("FMain_Count_Infos", resourceCulture);
-            }
-        }
+
+
         
         /// <summary>
         ///   Looks up a localized string similar to Zmena dát o zvuku.
@@ -3491,5 +3451,9 @@ namespace RawBankEditor.Properties {
                 return ResourceManager.GetString("Cmd_Updates", resourceCulture);
             }
         }
+
+
+
+
     }
 }

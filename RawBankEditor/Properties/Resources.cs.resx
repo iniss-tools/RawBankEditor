@@ -195,12 +195,6 @@ Opravte hodnotu nebo úpravu zrušte klávesou Esc.</value>
   <data name="FMain_Count_Errors" xml:space="preserve">
     <value>chyba|chyby|chyb</value>
   </data>
-  <data name="FMain_Count_Warnings" xml:space="preserve">
-    <value>upozornění|upozornění|upozornění</value>
-  </data>
-  <data name="FMain_Count_Infos" xml:space="preserve">
-    <value>zpráva|zprávy|zpráv</value>
-  </data>
   <data name="Action_SoundData" xml:space="preserve">
     <value>Změna dat zvuku</value>
   </data>
@@ -468,17 +462,8 @@ Program RawBankEditor není oficiální aplikace společnosti CHAPS ani společn
   <data name="FMain_Save_Changes" xml:space="preserve">
     <value>V souborech jste provedli změny. Uložit změny?</value>
   </data>
-  <data name="RError" xml:space="preserve">
-    <value>Chyba</value>
-  </data>
-  <data name="RInfo" xml:space="preserve">
-    <value>Informace</value>
-  </data>
   <data name="RQuestion" xml:space="preserve">
     <value>Otázka</value>
-  </data>
-  <data name="RWarning" xml:space="preserve">
-    <value>Upozornění</value>
   </data>
   <data name="FMain_DoConvertLang" xml:space="preserve">
     <value>Všechny zvuky v jazyce se převedou do formátu {0}. Zvuky, které už jsou v tomto formátu, zůstanou beze změny. Může to chvíli trvat.
@@ -565,10 +550,10 @@ Původní soubory jsou ve složce:
     <value>Nastavení programu</value>
   </data>
   <data name="Cmd_HighlightProblem" xml:space="preserve">
-    <value>Zvýraznit problém</value>
+    <value>Přejít na místo</value>
   </data>
   <data name="Cmd_ResolveProblem" xml:space="preserve">
-    <value>Vyřešit problém</value>
+    <value>Opravit problém</value>
   </data>
   <data name="FMain_Vyberte_priecinok_s_INISS" xml:space="preserve">
     <value>Vyberte složku s INISS.exe</value>

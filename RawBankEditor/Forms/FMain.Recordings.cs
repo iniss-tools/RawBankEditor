@@ -296,8 +296,7 @@ partial class FMain
     /// </summary>
     private void DoGenerateMissingFromErrors()
     {
-        var selected = dgvErrors.SelectedRows.Cast<DataGridViewRow>().Select(r => r.DataBoundItem).OfType<SoundFileMissing>()
-            .Select(m => m.Sound).Where(s => s.File is null).ToList();
+        List<FyzSound> selected = _problemsView.Selected is MessageRow { Source: SoundFileMissing { Sound.File: null } missing } ? [missing.Sound] : [];
         if (selected.Count == 0)
             DoGenerateMissing();
         else

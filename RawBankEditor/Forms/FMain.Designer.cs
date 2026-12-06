@@ -43,9 +43,6 @@ namespace RawBankEditor.Forms
             System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle5 = new System.Windows.Forms.DataGridViewCellStyle();
             System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle6 = new System.Windows.Forms.DataGridViewCellStyle();
             System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(FMain));
-            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle7 = new System.Windows.Forms.DataGridViewCellStyle();
-            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle8 = new System.Windows.Forms.DataGridViewCellStyle();
-            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle9 = new System.Windows.Forms.DataGridViewCellStyle();
             this.titleBar = new ExControls.ExTitleBar();
             this.menuStripMain = new System.Windows.Forms.MenuStrip();
             this.tsmiFile = new System.Windows.Forms.ToolStripMenuItem();
@@ -193,24 +190,9 @@ namespace RawBankEditor.Forms
             this.cmiConvertSoundsToWav = new ToolsCore.Icons.IconToolStripMenuItem();
             this.fyzSoundBindingSource = new System.Windows.Forms.BindingSource(this.components);
             this.tableLayoutPanel4 = new ExControls.ExTableLayoutPanel();
-            this.toolStripErrors = new System.Windows.Forms.ToolStrip();
-            this.tsbErrors = new ToolsCore.Icons.IconToolStripButton();
-            this.toolStripSeparator13 = new System.Windows.Forms.ToolStripSeparator();
-            this.tsbWarnings = new ToolsCore.Icons.IconToolStripButton();
-            this.toolStripSeparator14 = new System.Windows.Forms.ToolStripSeparator();
-            this.tsbInfos = new ToolsCore.Icons.IconToolStripButton();
-            this.tsbResolveProblem = new ToolsCore.Icons.IconToolStripButton();
-            this.tsbHighlightProblem = new ToolsCore.Icons.IconToolStripButton();
-            this.dgvErrors = new System.Windows.Forms.DataGridView();
-            this.cMsgType = new System.Windows.Forms.DataGridViewImageColumn();
-            this.cMsgCode = new System.Windows.Forms.DataGridViewLinkColumn();
-            this.cMessage = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.cMsgResolve = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.cMsgPath = new System.Windows.Forms.DataGridViewTextBoxColumn();
             this.contextMenuErrors = new System.Windows.Forms.ContextMenuStrip(this.components);
             this.cmiHighlightProblem = new ToolsCore.Icons.IconToolStripMenuItem();
             this.cmiResolveProblem = new ToolsCore.Icons.IconToolStripMenuItem();
-            this.rawBankMessageBindingSource = new System.Windows.Forms.BindingSource(this.components);
             this.tableLayoutPanel5 = new ExControls.ExTableLayoutPanel();
             this.mmErrors = new RawBankEditor.Controls.MinButton();
             this.label3 = new System.Windows.Forms.Label();
@@ -294,10 +276,7 @@ namespace RawBankEditor.Forms
             this.contextMenuSounds.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.fyzSoundBindingSource)).BeginInit();
             this.tableLayoutPanel4.SuspendLayout();
-            this.toolStripErrors.SuspendLayout();
-            ((System.ComponentModel.ISupportInitialize)(this.dgvErrors)).BeginInit();
             this.contextMenuErrors.SuspendLayout();
-            ((System.ComponentModel.ISupportInitialize)(this.rawBankMessageBindingSource)).BeginInit();
             this.tableLayoutPanel5.SuspendLayout();
             this.tableLayoutPanel1.SuspendLayout();
             this.statusStripMain.SuspendLayout();
@@ -1541,8 +1520,6 @@ namespace RawBankEditor.Forms
             this.tableLayoutPanel4.CellBorderStyle = System.Windows.Forms.TableLayoutPanelCellBorderStyle.Single;
             this.tableLayoutPanel4.ColumnCount = 1;
             this.tableLayoutPanel4.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Percent, 100F));
-            this.tableLayoutPanel4.Controls.Add(this.toolStripErrors, 0, 1);
-            this.tableLayoutPanel4.Controls.Add(this.dgvErrors, 0, 2);
             this.tableLayoutPanel4.Controls.Add(this.tableLayoutPanel5, 0, 0);
             resources.ApplyResources(this.tableLayoutPanel4, "tableLayoutPanel4");
             this.tableLayoutPanel4.Margin = new System.Windows.Forms.Padding(2);
@@ -1551,180 +1528,6 @@ namespace RawBankEditor.Forms
             this.tableLayoutPanel4.RowStyles.Add(new System.Windows.Forms.RowStyle());
             this.tableLayoutPanel4.RowStyles.Add(new System.Windows.Forms.RowStyle());
             this.tableLayoutPanel4.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Absolute, 16F));
-            // 
-            // toolStripErrors
-            // 
-            this.toolStripErrors.BackColor = System.Drawing.SystemColors.Control;
-            this.toolStripErrors.GripStyle = System.Windows.Forms.ToolStripGripStyle.Hidden;
-            this.toolStripErrors.ImageScalingSize = new System.Drawing.Size(20, 20);
-            this.toolStripErrors.Items.AddRange(new System.Windows.Forms.ToolStripItem[] {
-            this.tsbErrors,
-            this.toolStripSeparator13,
-            this.tsbWarnings,
-            this.toolStripSeparator14,
-            this.tsbInfos,
-            this.tsbResolveProblem,
-            this.tsbHighlightProblem});
-            resources.ApplyResources(this.toolStripErrors, "toolStripErrors");
-            this.toolStripErrors.Margin = new System.Windows.Forms.Padding(2, 2, 2, 0);
-            this.toolStripErrors.Name = "toolStripErrors";
-            // 
-            // tsbErrors
-            // 
-            this.tsbErrors.Checked = true;
-            this.tsbErrors.CheckOnClick = true;
-            this.tsbErrors.CheckState = System.Windows.Forms.CheckState.Checked;
-            this.tsbErrors.Name = "tsbErrors";
-            this.tsbErrors.IconName = "status-error";
-            resources.ApplyResources(this.tsbErrors, "tsbErrors");
-            this.tsbErrors.CheckedChanged += new System.EventHandler(this.tsbErrors_CheckedChanged);
-            // 
-            // toolStripSeparator13
-            // 
-            this.toolStripSeparator13.Name = "toolStripSeparator13";
-            resources.ApplyResources(this.toolStripSeparator13, "toolStripSeparator13");
-            // 
-            // tsbWarnings
-            // 
-            this.tsbWarnings.Checked = true;
-            this.tsbWarnings.CheckOnClick = true;
-            this.tsbWarnings.CheckState = System.Windows.Forms.CheckState.Checked;
-            this.tsbWarnings.Name = "tsbWarnings";
-            this.tsbWarnings.IconName = "status-warning";
-            resources.ApplyResources(this.tsbWarnings, "tsbWarnings");
-            this.tsbWarnings.CheckedChanged += new System.EventHandler(this.tsbWarnings_CheckedChanged);
-            // 
-            // toolStripSeparator14
-            // 
-            this.toolStripSeparator14.Name = "toolStripSeparator14";
-            resources.ApplyResources(this.toolStripSeparator14, "toolStripSeparator14");
-            // 
-            // tsbInfos
-            // 
-            this.tsbInfos.Checked = true;
-            this.tsbInfos.CheckOnClick = true;
-            this.tsbInfos.CheckState = System.Windows.Forms.CheckState.Checked;
-            this.tsbInfos.Name = "tsbInfos";
-            this.tsbInfos.IconName = "status-info";
-            resources.ApplyResources(this.tsbInfos, "tsbInfos");
-            this.tsbInfos.CheckedChanged += new System.EventHandler(this.tsbInfos_CheckedChanged);
-            // 
-            // tsbResolveProblem
-            // 
-            this.tsbResolveProblem.Alignment = System.Windows.Forms.ToolStripItemAlignment.Right;
-            this.tsbResolveProblem.DisplayStyle = System.Windows.Forms.ToolStripItemDisplayStyle.Image;
-            this.tsbResolveProblem.Enabled = false;
-            this.tsbResolveProblem.Name = "tsbResolveProblem";
-            this.tsbResolveProblem.IconName = "wrench";
-            resources.ApplyResources(this.tsbResolveProblem, "tsbResolveProblem");
-            // 
-            // tsbHighlightProblem
-            // 
-            this.tsbHighlightProblem.Alignment = System.Windows.Forms.ToolStripItemAlignment.Right;
-            this.tsbHighlightProblem.DisplayStyle = System.Windows.Forms.ToolStripItemDisplayStyle.Image;
-            this.tsbHighlightProblem.Enabled = false;
-            this.tsbHighlightProblem.Name = "tsbHighlightProblem";
-            this.tsbHighlightProblem.IconName = "search";
-            resources.ApplyResources(this.tsbHighlightProblem, "tsbHighlightProblem");
-            // 
-            // dgvErrors
-            // 
-            this.dgvErrors.AllowUserToAddRows = false;
-            this.dgvErrors.AllowUserToDeleteRows = false;
-            this.dgvErrors.AllowUserToResizeRows = false;
-            this.dgvErrors.AutoGenerateColumns = false;
-            this.dgvErrors.BackgroundColor = System.Drawing.SystemColors.Control;
-            this.dgvErrors.BorderStyle = System.Windows.Forms.BorderStyle.None;
-            dataGridViewCellStyle7.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
-            dataGridViewCellStyle7.BackColor = System.Drawing.SystemColors.Control;
-            dataGridViewCellStyle7.Font = new System.Drawing.Font("Microsoft Sans Serif", 7.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(238)));
-            dataGridViewCellStyle7.ForeColor = System.Drawing.SystemColors.WindowText;
-            dataGridViewCellStyle7.SelectionBackColor = System.Drawing.SystemColors.Highlight;
-            dataGridViewCellStyle7.SelectionForeColor = System.Drawing.SystemColors.HighlightText;
-            dataGridViewCellStyle7.WrapMode = System.Windows.Forms.DataGridViewTriState.True;
-            this.dgvErrors.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle7;
-            this.dgvErrors.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
-            this.dgvErrors.Columns.AddRange(new System.Windows.Forms.DataGridViewColumn[] {
-            this.cMsgType,
-            this.cMsgCode,
-            this.cMessage,
-            this.cMsgResolve,
-            this.cMsgPath});
-            this.dgvErrors.ContextMenuStrip = this.contextMenuErrors;
-            this.dgvErrors.DataSource = this.rawBankMessageBindingSource;
-            dataGridViewCellStyle8.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
-            dataGridViewCellStyle8.BackColor = System.Drawing.SystemColors.Window;
-            dataGridViewCellStyle8.Font = new System.Drawing.Font("Microsoft Sans Serif", 7.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(238)));
-            dataGridViewCellStyle8.ForeColor = System.Drawing.SystemColors.ControlText;
-            dataGridViewCellStyle8.SelectionBackColor = System.Drawing.SystemColors.Highlight;
-            dataGridViewCellStyle8.SelectionForeColor = System.Drawing.SystemColors.HighlightText;
-            dataGridViewCellStyle8.WrapMode = System.Windows.Forms.DataGridViewTriState.False;
-            this.dgvErrors.DefaultCellStyle = dataGridViewCellStyle8;
-            resources.ApplyResources(this.dgvErrors, "dgvErrors");
-            this.dgvErrors.Margin = new System.Windows.Forms.Padding(2);
-            this.dgvErrors.MultiSelect = false;
-            this.dgvErrors.Name = "dgvErrors";
-            this.dgvErrors.ReadOnly = true;
-            dataGridViewCellStyle9.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
-            dataGridViewCellStyle9.BackColor = System.Drawing.SystemColors.Control;
-            dataGridViewCellStyle9.Font = new System.Drawing.Font("Microsoft Sans Serif", 7.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(238)));
-            dataGridViewCellStyle9.ForeColor = System.Drawing.SystemColors.WindowText;
-            dataGridViewCellStyle9.SelectionBackColor = System.Drawing.SystemColors.Highlight;
-            dataGridViewCellStyle9.SelectionForeColor = System.Drawing.SystemColors.HighlightText;
-            dataGridViewCellStyle9.WrapMode = System.Windows.Forms.DataGridViewTriState.True;
-            this.dgvErrors.RowHeadersDefaultCellStyle = dataGridViewCellStyle9;
-            this.dgvErrors.RowHeadersVisible = false;
-            this.dgvErrors.RowHeadersWidth = 51;
-            this.dgvErrors.RowTemplate.Height = 24;
-            this.dgvErrors.SelectionMode = System.Windows.Forms.DataGridViewSelectionMode.FullRowSelect;
-            this.dgvErrors.CellDoubleClick += new System.Windows.Forms.DataGridViewCellEventHandler(this.DgvErrors_CellDoubleClick);
-            this.dgvErrors.CellFormatting += new System.Windows.Forms.DataGridViewCellFormattingEventHandler(this.dgvErrors_CellFormatting);
-            this.dgvErrors.CellMouseDown += new System.Windows.Forms.DataGridViewCellMouseEventHandler(this.DgvErrors_CellMouseDown);
-            // 
-            // cMsgType
-            // 
-            this.cMsgType.AutoSizeMode = System.Windows.Forms.DataGridViewAutoSizeColumnMode.AllCells;
-            resources.ApplyResources(this.cMsgType, "cMsgType");
-            this.cMsgType.MinimumWidth = 6;
-            this.cMsgType.Name = "cMsgType";
-            this.cMsgType.ReadOnly = true;
-            this.cMsgType.Resizable = System.Windows.Forms.DataGridViewTriState.True;
-            this.cMsgType.SortMode = System.Windows.Forms.DataGridViewColumnSortMode.Automatic;
-            // 
-            // cMsgCode
-            // 
-            this.cMsgCode.AutoSizeMode = System.Windows.Forms.DataGridViewAutoSizeColumnMode.AllCells;
-            this.cMsgCode.DataPropertyName = "Code";
-            resources.ApplyResources(this.cMsgCode, "cMsgCode");
-            this.cMsgCode.LinkBehavior = System.Windows.Forms.LinkBehavior.HoverUnderline;
-            this.cMsgCode.Name = "cMsgCode";
-            this.cMsgCode.ReadOnly = true;
-            // 
-            // cMessage
-            // 
-            this.cMessage.AutoSizeMode = System.Windows.Forms.DataGridViewAutoSizeColumnMode.AllCells;
-            this.cMessage.DataPropertyName = "Message";
-            resources.ApplyResources(this.cMessage, "cMessage");
-            this.cMessage.MinimumWidth = 450;
-            this.cMessage.Name = "cMessage";
-            this.cMessage.ReadOnly = true;
-            // 
-            // cMsgResolve
-            // 
-            this.cMsgResolve.AutoSizeMode = System.Windows.Forms.DataGridViewAutoSizeColumnMode.AllCells;
-            this.cMsgResolve.DataPropertyName = "ResolveMessage";
-            resources.ApplyResources(this.cMsgResolve, "cMsgResolve");
-            this.cMsgResolve.MinimumWidth = 150;
-            this.cMsgResolve.Name = "cMsgResolve";
-            this.cMsgResolve.ReadOnly = true;
-            // 
-            // cMsgPath
-            // 
-            this.cMsgPath.AutoSizeMode = System.Windows.Forms.DataGridViewAutoSizeColumnMode.Fill;
-            this.cMsgPath.DataPropertyName = "Path";
-            resources.ApplyResources(this.cMsgPath, "cMsgPath");
-            this.cMsgPath.Name = "cMsgPath";
-            this.cMsgPath.ReadOnly = true;
             // 
             // contextMenuErrors
             // 
@@ -1739,7 +1542,7 @@ namespace RawBankEditor.Forms
             // 
             this.cmiHighlightProblem.Enabled = false;
             this.cmiHighlightProblem.Name = "cmiHighlightProblem";
-            this.cmiHighlightProblem.IconName = "search";
+            this.cmiHighlightProblem.IconName = "target";
             resources.ApplyResources(this.cmiHighlightProblem, "cmiHighlightProblem");
             // 
             // cmiResolveProblem
@@ -1755,10 +1558,6 @@ namespace RawBankEditor.Forms
             this.cmiGenerateMissing.Name = "cmiGenerateMissing";
             this.cmiGenerateMissing.IconName = "sparkle";
             resources.ApplyResources(this.cmiGenerateMissing, "cmiGenerateMissing");
-            // 
-            // rawBankMessageBindingSource
-            // 
-            this.rawBankMessageBindingSource.DataSource = typeof(RawBankEditor.Entities.IRawBankMessage);
             // 
             // tableLayoutPanel5
             // 
@@ -1848,7 +1647,9 @@ namespace RawBankEditor.Forms
             // toolStripMain
             // 
             this.toolStripMain.BackColor = System.Drawing.SystemColors.MenuBar;
+            this.toolStripMain.GripStyle = System.Windows.Forms.ToolStripGripStyle.Hidden;
             this.toolStripMain.ImageScalingSize = new System.Drawing.Size(20, 20);
+            this.toolStripMain.Padding = new System.Windows.Forms.Padding(5, 0, 1, 0);
             this.toolStripMain.Items.AddRange(new System.Windows.Forms.ToolStripItem[] {
             this.tsbOpen,
             this.tsbRecent,
@@ -2282,11 +2083,7 @@ namespace RawBankEditor.Forms
             ((System.ComponentModel.ISupportInitialize)(this.fyzSoundBindingSource)).EndInit();
             this.tableLayoutPanel4.ResumeLayout(false);
             this.tableLayoutPanel4.PerformLayout();
-            this.toolStripErrors.ResumeLayout(false);
-            this.toolStripErrors.PerformLayout();
-            ((System.ComponentModel.ISupportInitialize)(this.dgvErrors)).EndInit();
             this.contextMenuErrors.ResumeLayout(false);
-            ((System.ComponentModel.ISupportInitialize)(this.rawBankMessageBindingSource)).EndInit();
             this.tableLayoutPanel5.ResumeLayout(false);
             this.tableLayoutPanel5.PerformLayout();
             this.tableLayoutPanel1.ResumeLayout(false);
@@ -2375,13 +2172,6 @@ namespace RawBankEditor.Forms
         private System.Windows.Forms.SplitContainer splitSoundsErrors;
         private ExTableLayoutPanel tableLayoutPanel4;
         private System.Windows.Forms.Label label3;
-        private System.Windows.Forms.ToolStrip toolStripErrors;
-        private ToolsCore.Icons.IconToolStripButton tsbErrors;
-        private ToolsCore.Icons.IconToolStripButton tsbWarnings;
-        private ToolsCore.Icons.IconToolStripButton tsbInfos;
-        private System.Windows.Forms.ToolStripSeparator toolStripSeparator13;
-        private System.Windows.Forms.ToolStripSeparator toolStripSeparator14;
-        internal System.Windows.Forms.DataGridView dgvErrors;
         private ToolsCore.Icons.IconToolStripButton tsbOpenInExplorer;
         private ToolsCore.Icons.IconToolStripButton tsbPlay;
         private ExTableLayoutPanel tableLayoutPanel5;
@@ -2399,7 +2189,6 @@ namespace RawBankEditor.Forms
         private System.Windows.Forms.BindingSource fileSystemElementBindingSource;
         private ToolsCore.Icons.IconToolStripButton tsbRenameFileDir;
         private ToolsCore.Icons.IconToolStripButton tsbDeleteFileDir;
-        private System.Windows.Forms.BindingSource rawBankMessageBindingSource;
         private ToolsCore.Icons.IconToolStripDropDownButton tssbErrors;
         private ToolStripSeparator toolStripSeparator19;
         private IconToolStripMenuItem cmiConvertSoundsToWav;
@@ -2415,8 +2204,6 @@ namespace RawBankEditor.Forms
         private ContextMenuStrip contextMenuErrors;
         private IconToolStripMenuItem cmiHighlightProblem;
         private IconToolStripMenuItem cmiResolveProblem;
-        private IconToolStripButton tsbResolveProblem;
-        private IconToolStripButton tsbHighlightProblem;
         private BindingSource fyzGroupBindingSource;
         private ToolStripSeparator toolStripSeparator4;
         private IconToolStripMenuItem cmiConvertGroupToWav;
@@ -2487,11 +2274,6 @@ namespace RawBankEditor.Forms
         private DataGridViewTextBoxColumn cSoundFileName;
         private DataGridViewTextBoxColumn cSoundDuration;
         private DataGridViewTextBoxColumn cSoundText;
-        private DataGridViewImageColumn cMsgType;
-        private DataGridViewLinkColumn cMsgCode;
-        private DataGridViewTextBoxColumn cMessage;
-        private DataGridViewTextBoxColumn cMsgResolve;
-        private DataGridViewTextBoxColumn cMsgPath;
         private DataGridViewTextBoxColumn cGroupName;
         private DataGridViewTextBoxColumn cGroupRelativePath;
         private DataGridViewTextBoxColumn cGroupCountSounds;

@@ -1,5 +1,7 @@
 using ExControls;
+using RawBankEditor.Entities;
 using RawBankEditor.Properties;
+using ToolsCore.Forms.Problems;
 using ToolsCore.Tools;
 
 namespace RawBankEditor.Forms;
@@ -16,6 +18,7 @@ public partial class FMain
     private readonly ExDockPanel _groupsPanel = new(GroupsPanelKey, Resources.Panel_Groups);
     private readonly ExDockPanel _explorerPanel = new(ExplorerPanelKey, Resources.Panel_Explorer);
     private readonly ExDockPanel _errorsPanel = new(ErrorsPanelKey, Resources.Panel_Errors);
+    private readonly ProblemsView _problemsView = new();
     private string _defaultLayout = "";
 
     /// <summary>
@@ -28,7 +31,7 @@ public partial class FMain
         SuspendLayout();
         MoveToPanel(_groupsPanel, toolStripGroups, dgvGroups);
         MoveToPanel(_explorerPanel, toolStripExplorer, dgvExplorer);
-        MoveToPanel(_errorsPanel, toolStripErrors, dgvErrors);
+        InitProblems();
         dgvSounds.Parent?.Controls.Remove(dgvSounds);
         dgvSounds.Dock = DockStyle.Fill;
         _dock.Document.Controls.Add(dgvSounds);
@@ -64,6 +67,30 @@ public partial class FMain
         toolStrip.Dock = DockStyle.Top;
         grid.Dock = DockStyle.Fill;
         panel.Controls.AddRange([grid, toolStrip]);
+    }
+
+    /// <summary>
+    /// Panel Problemy: spolocny panel ToolsCore nad spravami otvoreneho jazyka. Prejst na miesto (aj dvojklik a Enter)
+    /// vyberie skupinu, zvuk alebo subor, Opravit spravu vyriesi a banku skontroluje znova.
+    /// </summary>
+    private void InitProblems()
+    {
+        _problemsView.CanNavigate = true;
+        _problemsView.CanFix = true;
+        _problemsView.NavigateRequested += (_, e) => ((MessageRow)e.Row).Source.Show(this);
+        _problemsView.FixRequested += (_, e) => Resolve(((MessageRow)e.Row).Source);
+        _problemsView.Grid.ContextMenuStrip = contextMenuErrors;
+        _problemsView.Dock = DockStyle.Fill;
+        _errorsPanel.Controls.Add(_problemsView);
+    }
+
+    // panel Problemy ukaze spravy otvoreneho jazyka (filtre, hladanie a vybrana sprava ostanu)
+    private void ShowMessages() => _problemsView.ShowProblems(_messages.Select(message => new MessageRow(message)));
+
+    private void Resolve(IRawBankMessage problem)
+    {
+        problem.Resolve(this);
+        CheckProjectState();
     }
 
     private void CreateViewCommands()

@@ -127,7 +127,7 @@ public partial class FMain : ExForm
         _soundColumns.Reset += (_, _) => SetColumnsAutoWidth();
         GridColumns.Attach(dgvGroups, "Groups", () => _bank.Config, SaveConfig);
         GridColumns.Attach(dgvExplorer, "Explorer", () => _bank.Config, SaveConfig);
-        GridColumns.Attach(dgvErrors, "Errors", () => _bank.Config, SaveConfig);
+        GridColumns.Attach(_problemsView.Grid, "Errors", () => _bank.Config, SaveConfig);
 
         tsmimWrapTextSoundCol.Checked = _bank.Config.WrapSoundText;
     }
@@ -277,7 +277,7 @@ public partial class FMain : ExForm
         var leftovers = _bank.Open(project);
         if (leftovers.Count > 0)
             _dialogs.ShowWarning(string.Format(CultureInfo.CurrentCulture, Resources.FMain_JournalLeftovers, ListOf(leftovers)));
-        dgvErrors.DataSource = null;
+        _problemsView.Clear();
         Text = @$"{Application.ProductName} - {_bank.Project!.AbsPathToINISS}";
         ApplyBankKind();
 
@@ -624,7 +624,7 @@ public partial class FMain : ExForm
         ChangeStatusReady();
         UpdateCommandStates();
 
-        dgvErrors.DataSource = _messages;
+        ShowMessages();
         fileSystemWatcher.Path = _bank.PathToBank;
         fileSystemWatcher.EnableRaisingEvents = true;
     }
@@ -640,6 +640,7 @@ public partial class FMain : ExForm
         _programChange = false;
         ExplorerContent.Clear();
         _messages.Clear();
+        ShowMessages();
         tscboxLanguages.Enabled = true;
 
         // jazyk sa da odstranit alebo pridat iny; ukladanie a konverzia jazyka su vypnute (_languageLoaded)
@@ -1213,31 +1214,16 @@ public partial class FMain : ExForm
 
     #region ErrorsPanel
 
-    private void DgvErrors_CellMouseDown(object sender, DataGridViewCellMouseEventArgs e)
-    {
-        if (e.Button.HasFlag(MouseButtons.Right) && e.RowIndex != -1)
-        {
-            dgvErrors.Rows[e.RowIndex].Selected = true;
-        }
-    }
-
     private void DoFindProblem()
     {
-        if (dgvErrors.IsSelectionEmpty())
-            return;
-
-        var problem = (IRawBankMessage)dgvErrors.SelectedRows[0].DataBoundItem!;
-        problem.Show(this);
+        if (_problemsView.Selected is MessageRow row)
+            row.Source.Show(this);
     }
 
     private void DoSolveProblem()
     {
-        if (dgvErrors.IsSelectionEmpty())
-            return;
-
-        var problem = (IRawBankMessage)dgvErrors.SelectedRows[0].DataBoundItem!;
-        problem.Resolve(this);
-        CheckProjectState();
+        if (_problemsView.Selected is MessageRow row)
+            Resolve(row.Source);
     }
 
     #endregion
@@ -1955,80 +1941,8 @@ public partial class FMain : ExForm
     // pocitadlo volani FillExplorerList - starsie volanie po await zisti, ze prieskumnik uz ukazuje nieco ine
     private int _explorerFillGeneration;
 
-    private void tsbErrors_CheckedChanged(object sender, EventArgs e) => ShowHideMessages();
-
-    private void tsbWarnings_CheckedChanged(object sender, EventArgs e) => ShowHideMessages();
-
-    private void tsbInfos_CheckedChanged(object sender, EventArgs e) => ShowHideMessages();
-
-    private void ShowHideMessages()
-    {
-        if (dgvErrors.DataSource is null)
-            return;
-
-        var showErrors = tsbErrors.Checked;
-        var showWarnings = tsbWarnings.Checked;
-        var showInfos = tsbInfos.Checked;
-
-        //https://stackoverflow.com/questions/18942017/unable-to-set-row-visible-false-of-a-datagridview
-        var currencyManager = (CurrencyManager)BindingContext![dgvErrors.DataSource]!;
-        currencyManager.SuspendBinding();
-            
-        foreach (DataGridViewRow row in dgvErrors.Rows)
-        {
-            if (row.DataBoundItem is IRawBankMessage message)
-            {
-                if (showErrors && message.Type == MessageType.Error)
-                    row.Visible = true;
-                else if (showWarnings && message.Type == MessageType.Warning)
-                    row.Visible = true;
-                else if (showInfos && message.Type == MessageType.Info)
-                    row.Visible = true;
-                else
-                    row.Visible = false;
-            }
-        }
-
-        currencyManager.ResumeBinding();
-    }
-
-    private void dgvErrors_CellFormatting(object sender, DataGridViewCellFormattingEventArgs e)
-    {
-        if (cMsgType.Index == e.ColumnIndex)
-        {
-            if (dgvErrors.Rows[e.RowIndex].DataBoundItem is IRawBankMessage msg)
-            {
-                switch (msg.Type)
-                {
-                    case MessageType.Info:
-                        e.Value = IconImages.For(dgvErrors, "status-info");
-                        dgvErrors.Rows[e.RowIndex].Cells[nameof(cMsgType)].ToolTipText = Resources.RInfo;
-                        break;
-                    case MessageType.Warning:
-                        e.Value = IconImages.For(dgvErrors, "status-warning");
-                        dgvErrors.Rows[e.RowIndex].Cells[nameof(cMsgType)].ToolTipText = Resources.RWarning;
-                        break;
-                    case MessageType.Error:
-                        e.Value = IconImages.For(dgvErrors, "status-error");
-                        dgvErrors.Rows[e.RowIndex].Cells[nameof(cMsgType)].ToolTipText = Resources.RError;
-                        break;
-                    default:
-                        throw new UnreachableException();
-                }
-            }
-        }
-    }
-
     // vyska riadka prieskumnika je 24 - ikona 20, v zozname chyb 16
     private const int ExplorerIconSize = 20;
-
-    private void DgvErrors_CellDoubleClick(object sender, DataGridViewCellEventArgs e)
-    {
-        if (e.RowIndex == -1)
-            return;
-
-        ((IRawBankMessage)dgvErrors.Rows[e.RowIndex].DataBoundItem!).Show(this);
-    }
 
     private void ChangeManager_UndoRedoStateChanged(object sender, UndoRedoStateEventArgs e)
     {
@@ -2055,36 +1969,12 @@ public partial class FMain : ExForm
         return $"{count} {(count == 1 ? f[0] : count is >= 2 and <= 4 ? f[1] : f[2])}";
     }
 
+    // pocet chyb v stavovom riadku (pocty v paneli Problemy pocita panel)
     private void Messages_ListChanged(object? sender, ListChangedEventArgs e)
     {
-        var errorCount = 0;
-        var warningCount = 0;
-        var infoCount = 0;
-
-        foreach (var message in _messages)
-        {
-            switch (message.Type)
-            {
-                case MessageType.Info:
-                    infoCount++;
-                    break;
-                case MessageType.Warning:
-                    warningCount++;
-                    break;
-                case MessageType.Error:
-                    errorCount++;
-                    break;
-                default:
-                    throw new UnreachableException();
-            }
-        }
-
+        var errorCount = _messages.Count(message => message.Type == MessageType.Error);
         Invoke(() =>
         {
-            tsbErrors.Text = CountText(errorCount, Resources.FMain_Count_Errors);
-            tsbWarnings.Text = CountText(warningCount, Resources.FMain_Count_Warnings);
-            tsbInfos.Text = CountText(infoCount, Resources.FMain_Count_Infos);
-
             if (errorCount != 0)
             {
                 tssbErrors.IconName = "status-error";
@@ -2174,8 +2064,7 @@ public partial class FMain : ExForm
             //ignored
         }
 
-        // nove riadky su viditelne - skryte typy sprav sa musia skryt znova
-        ShowHideMessages();
+        ShowMessages();
     }
 
     private void DgvSounds_MouseDown(object sender, MouseEventArgs e)

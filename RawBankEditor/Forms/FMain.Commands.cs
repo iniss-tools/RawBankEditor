@@ -111,8 +111,9 @@ public partial class FMain
         Add(RbeCommands.Prosody, DoProsody, () => LanguageReady && CurrentLanguage != null, tsmimProsody);
         Add(RbeCommands.Pronunciation, DoPronunciation, () => LanguageReady && CurrentLanguage != null, tsmimPronunciation);
 
-        Add(RbeCommands.HighlightProblem, DoFindProblem, ready, tsbHighlightProblem, cmiHighlightProblem);
-        Add(RbeCommands.ResolveProblem, DoSolveProblem, ready, tsbResolveProblem, cmiResolveProblem);
+        // tlacidla panela Problemy riadi panel sam - prikazy su v ponuke tabulky a na klavesoch
+        Add(RbeCommands.HighlightProblem, DoFindProblem, () => ready() && _problemsView.Selected is not null, cmiHighlightProblem);
+        Add(RbeCommands.ResolveProblem, DoSolveProblem, () => ready() && _problemsView.Selected is not null, cmiResolveProblem);
 
         Add(RbeCommands.AppSettings, () => ShowAppSettings(), null, tsmimAppSettings, tsbAppSettings);
         Add(RbeCommands.InfoApp, ShowInfoApp, null, tsmimInfoApp, tsbInfoApp);

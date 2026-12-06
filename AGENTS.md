@@ -18,6 +18,10 @@ Pravidlá desktopových programov (WinForms, texty v `Resources`, ručné `*.Des
   (`ConfigBase.DockLayout`, ukladá sa pri `FormClosed`) – nemeniť; panely sa pridávajú pred `ApplyThemeAndFonts`,
   rozloženie sa obnoví až po ňom. Konštruktor `FMain` zapisuje config.xml pri zmene zalamovania textu – testy okna
   nastavujú `WrapSoundText = false`.
+- Panel `Errors` (Problémy) je ToolsCore `ProblemsView` vytvorený v `FMain.Docking.cs` (`InitProblems`, riadok
+  `Forms/MessageRow` nad `IRawBankMessage` – Kód = `Code`, Popis = `Message`, Riešenie = `ResolveMessage`, Umiestnenie
+  = `Path`; Prejsť na miesto = `Show`, Opraviť = `Resolve`); obsah obnoví `ShowMessages`
+  po kontrole banky (`FileSystemWatcher` a časovač zachytia aj zmeny mimo programu).
 - Príkazy hlavného okna cez katalóg `RbeCommands` (ID = názov prvku skratky v config.xml, nemeniť).
 
 ## Príkazy

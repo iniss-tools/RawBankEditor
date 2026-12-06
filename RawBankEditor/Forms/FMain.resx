@@ -165,21 +165,9 @@
   <metadata name="fyzSoundBindingSource.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
     <value>1291, 21</value>
   </metadata>
-  <metadata name="toolStripErrors.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
-    <value>541, 25</value>
-  </metadata>
   <assembly alias="System.Drawing" name="System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a" />
-  <metadata name="cMsgCode.UserAddedColumn" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
-    <value>True</value>
-  </metadata>
-  <metadata name="cMsgPath.UserAddedColumn" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
-    <value>True</value>
-  </metadata>
   <metadata name="contextMenuErrors.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
     <value>766, 60</value>
-  </metadata>
-  <metadata name="rawBankMessageBindingSource.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
-    <value>399, 60</value>
   </metadata>
   <metadata name="statusStripMain.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
     <value>140, 19</value>
@@ -5670,189 +5658,6 @@
   <data name="&gt;&gt;tableLayoutPanel4.ZOrder" xml:space="preserve">
     <value>0</value>
   </data>
-  <data name="toolStripErrors.Location" type="System.Drawing.Point, System.Drawing">
-    <value>3, 33</value>
-  </data>
-  <data name="toolStripErrors.Size" type="System.Drawing.Size, System.Drawing">
-    <value>779, 27</value>
-  </data>
-  <data name="toolStripErrors.TabIndex" type="System.Int32, mscorlib">
-    <value>1</value>
-  </data>
-  <data name="toolStripErrors.Text" xml:space="preserve">
-    <value>toolStrip2</value>
-  </data>
-  <data name="&gt;&gt;toolStripErrors.Name" xml:space="preserve">
-    <value>toolStripErrors</value>
-  </data>
-  <data name="&gt;&gt;toolStripErrors.Type" xml:space="preserve">
-    <value>System.Windows.Forms.ToolStrip, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </data>
-  <data name="&gt;&gt;toolStripErrors.Parent" xml:space="preserve">
-    <value>tableLayoutPanel4</value>
-  </data>
-  <data name="&gt;&gt;toolStripErrors.ZOrder" xml:space="preserve">
-    <value>0</value>
-  </data>
-  <data name="tsbErrors.Size" type="System.Drawing.Size, System.Drawing">
-    <value>66, 24</value>
-  </data>
-  <data name="tsbErrors.Text" xml:space="preserve">
-    <value>0 chýb</value>
-  </data>
-  <data name="&gt;&gt;tsbErrors.Name" xml:space="preserve">
-    <value>tsbErrors</value>
-  </data>
-  <data name="&gt;&gt;tsbErrors.Type" xml:space="preserve">
-    <value>ToolsCore.Icons.IconToolStripButton, ToolsCore, Culture=neutral, PublicKeyToken=null</value>
-  </data>
-  <data name="toolStripSeparator13.Size" type="System.Drawing.Size, System.Drawing">
-    <value>6, 27</value>
-  </data>
-  <data name="&gt;&gt;toolStripSeparator13.Name" xml:space="preserve">
-    <value>toolStripSeparator13</value>
-  </data>
-  <data name="&gt;&gt;toolStripSeparator13.Type" xml:space="preserve">
-    <value>System.Windows.Forms.ToolStripSeparator, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </data>
-  <data name="tsbWarnings.Size" type="System.Drawing.Size, System.Drawing">
-    <value>100, 24</value>
-  </data>
-  <data name="tsbWarnings.Text" xml:space="preserve">
-    <value>0 upozornení</value>
-  </data>
-  <data name="&gt;&gt;tsbWarnings.Name" xml:space="preserve">
-    <value>tsbWarnings</value>
-  </data>
-  <data name="&gt;&gt;tsbWarnings.Type" xml:space="preserve">
-    <value>ToolsCore.Icons.IconToolStripButton, ToolsCore, Culture=neutral, PublicKeyToken=null</value>
-  </data>
-  <data name="toolStripSeparator14.Size" type="System.Drawing.Size, System.Drawing">
-    <value>6, 27</value>
-  </data>
-  <data name="&gt;&gt;toolStripSeparator14.Name" xml:space="preserve">
-    <value>toolStripSeparator14</value>
-  </data>
-  <data name="&gt;&gt;toolStripSeparator14.Type" xml:space="preserve">
-    <value>System.Windows.Forms.ToolStripSeparator, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </data>
-  <data name="tsbInfos.Size" type="System.Drawing.Size, System.Drawing">
-    <value>68, 24</value>
-  </data>
-  <data name="tsbInfos.Text" xml:space="preserve">
-    <value>0 správ</value>
-  </data>
-  <data name="&gt;&gt;tsbInfos.Name" xml:space="preserve">
-    <value>tsbInfos</value>
-  </data>
-  <data name="&gt;&gt;tsbInfos.Type" xml:space="preserve">
-    <value>ToolsCore.Icons.IconToolStripButton, ToolsCore, Culture=neutral, PublicKeyToken=null</value>
-  </data>
-  <data name="tsbResolveProblem.Size" type="System.Drawing.Size, System.Drawing">
-    <value>24, 24</value>
-  </data>
-  <data name="tsbResolveProblem.Text" xml:space="preserve">
-    <value>Vyriešiť</value>
-  </data>
-  <data name="&gt;&gt;tsbResolveProblem.Name" xml:space="preserve">
-    <value>tsbResolveProblem</value>
-  </data>
-  <data name="&gt;&gt;tsbResolveProblem.Type" xml:space="preserve">
-    <value>ToolsCore.Icons.IconToolStripButton, ToolsCore, Culture=neutral, PublicKeyToken=null</value>
-  </data>
-  <data name="tsbHighlightProblem.Size" type="System.Drawing.Size, System.Drawing">
-    <value>24, 24</value>
-  </data>
-  <data name="tsbHighlightProblem.Text" xml:space="preserve">
-    <value>Zvýrazniť problém</value>
-  </data>
-  <data name="&gt;&gt;tsbHighlightProblem.Name" xml:space="preserve">
-    <value>tsbHighlightProblem</value>
-  </data>
-  <data name="&gt;&gt;tsbHighlightProblem.Type" xml:space="preserve">
-    <value>ToolsCore.Icons.IconToolStripButton, ToolsCore, Culture=neutral, PublicKeyToken=null</value>
-  </data>
-  <data name="dgvErrors.Dock" type="System.Windows.Forms.DockStyle, System.Windows.Forms">
-    <value>Fill</value>
-  </data>
-  <data name="dgvErrors.Location" type="System.Drawing.Point, System.Drawing">
-    <value>3, 63</value>
-  </data>
-  <data name="dgvErrors.Size" type="System.Drawing.Size, System.Drawing">
-    <value>779, 91</value>
-  </data>
-  <data name="dgvErrors.TabIndex" type="System.Int32, mscorlib">
-    <value>2</value>
-  </data>
-  <data name="&gt;&gt;dgvErrors.Name" xml:space="preserve">
-    <value>dgvErrors</value>
-  </data>
-  <data name="&gt;&gt;dgvErrors.Type" xml:space="preserve">
-    <value>System.Windows.Forms.DataGridView, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </data>
-  <data name="&gt;&gt;dgvErrors.Parent" xml:space="preserve">
-    <value>tableLayoutPanel4</value>
-  </data>
-  <data name="&gt;&gt;dgvErrors.ZOrder" xml:space="preserve">
-    <value>1</value>
-  </data>
-  <data name="cMsgType.HeaderText" xml:space="preserve">
-    <value>Typ</value>
-  </data>
-  <data name="cMsgType.Width" type="System.Int32, mscorlib">
-    <value>50</value>
-  </data>
-  <data name="&gt;&gt;cMsgType.Name" xml:space="preserve">
-    <value>cMsgType</value>
-  </data>
-  <data name="&gt;&gt;cMsgType.Type" xml:space="preserve">
-    <value>System.Windows.Forms.DataGridViewImageColumn, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </data>
-  <data name="cMsgCode.HeaderText" xml:space="preserve">
-    <value>Kód</value>
-  </data>
-  <data name="cMsgCode.Width" type="System.Int32, mscorlib">
-    <value>32</value>
-  </data>
-  <data name="&gt;&gt;cMsgCode.Name" xml:space="preserve">
-    <value>cMsgCode</value>
-  </data>
-  <data name="&gt;&gt;cMsgCode.Type" xml:space="preserve">
-    <value>System.Windows.Forms.DataGridViewLinkColumn, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </data>
-  <data name="cMessage.HeaderText" xml:space="preserve">
-    <value>Správa</value>
-  </data>
-  <data name="cMessage.Width" type="System.Int32, mscorlib">
-    <value>450</value>
-  </data>
-  <data name="&gt;&gt;cMessage.Name" xml:space="preserve">
-    <value>cMessage</value>
-  </data>
-  <data name="&gt;&gt;cMessage.Type" xml:space="preserve">
-    <value>System.Windows.Forms.DataGridViewTextBoxColumn, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </data>
-  <data name="cMsgResolve.HeaderText" xml:space="preserve">
-    <value>Riešenie</value>
-  </data>
-  <data name="cMsgResolve.Width" type="System.Int32, mscorlib">
-    <value>150</value>
-  </data>
-  <data name="&gt;&gt;cMsgResolve.Name" xml:space="preserve">
-    <value>cMsgResolve</value>
-  </data>
-  <data name="&gt;&gt;cMsgResolve.Type" xml:space="preserve">
-    <value>System.Windows.Forms.DataGridViewTextBoxColumn, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </data>
-  <data name="cMsgPath.HeaderText" xml:space="preserve">
-    <value>Cesta</value>
-  </data>
-  <data name="&gt;&gt;cMsgPath.Name" xml:space="preserve">
-    <value>cMsgPath</value>
-  </data>
-  <data name="&gt;&gt;cMsgPath.Type" xml:space="preserve">
-    <value>System.Windows.Forms.DataGridViewTextBoxColumn, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </data>
   <data name="contextMenuErrors.Size" type="System.Drawing.Size, System.Drawing">
     <value>160, 48</value>
   </data>
@@ -5866,7 +5671,7 @@
     <value>159, 22</value>
   </data>
   <data name="cmiHighlightProblem.Text" xml:space="preserve">
-    <value>Zvýrazniť chybu</value>
+    <value>Prejsť na miesto</value>
   </data>
   <data name="&gt;&gt;cmiHighlightProblem.Name" xml:space="preserve">
     <value>cmiHighlightProblem</value>
@@ -5878,19 +5683,13 @@
     <value>159, 22</value>
   </data>
   <data name="cmiResolveProblem.Text" xml:space="preserve">
-    <value>Vyriešiť</value>
+    <value>Opraviť</value>
   </data>
   <data name="&gt;&gt;cmiResolveProblem.Name" xml:space="preserve">
     <value>cmiResolveProblem</value>
   </data>
   <data name="&gt;&gt;cmiResolveProblem.Type" xml:space="preserve">
     <value>ToolsCore.Icons.IconToolStripMenuItem, ToolsCore, Culture=neutral, PublicKeyToken=null</value>
-  </data>
-  <data name="&gt;&gt;rawBankMessageBindingSource.Name" xml:space="preserve">
-    <value>rawBankMessageBindingSource</value>
-  </data>
-  <data name="&gt;&gt;rawBankMessageBindingSource.Type" xml:space="preserve">
-    <value>System.Windows.Forms.BindingSource, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </data>
   <data name="tableLayoutPanel5.AutoSize" type="System.Boolean, mscorlib">
     <value>True</value>

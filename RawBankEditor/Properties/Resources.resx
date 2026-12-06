@@ -128,17 +128,8 @@ Program RawBankEditor nie je oficiálna aplikácia spoločnosti CHAPS ani spolo�
   <data name="raw" type="System.Resources.ResXFileRef, System.Windows.Forms">
     <value>..\Resources\raw.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
   </data>
-  <data name="RError" xml:space="preserve">
-    <value>Chyba</value>
-  </data>
-  <data name="RInfo" xml:space="preserve">
-    <value>Informácia</value>
-  </data>
   <data name="RQuestion" xml:space="preserve">
     <value>Otázka</value>
-  </data>
-  <data name="RWarning" xml:space="preserve">
-    <value>Upozornenie</value>
   </data>
   <data name="FMain_DoConvertLang" xml:space="preserve">
 	  <value>Všetky zvuky v jazyku sa prevedú do formátu {0}. Zvuky, ktoré už sú v tomto formáte, ostanú bez zmeny. Môže to chvíľu trvať.
@@ -225,10 +216,10 @@ Pôvodné súbory sú v priečinku:
     <value>Nastavenia programu</value>
   </data>
   <data name="Cmd_HighlightProblem" xml:space="preserve">
-    <value>Zvýrazniť problém</value>
+    <value>Prejsť na miesto</value>
   </data>
   <data name="Cmd_ResolveProblem" xml:space="preserve">
-    <value>Vyriešiť problém</value>
+    <value>Opraviť problém</value>
   </data>
   <data name="FMain_Vyberte_priecinok_s_INISS" xml:space="preserve">
     <value>Vyberte priečinok s INISS.exe</value>
@@ -310,12 +301,6 @@ Opravte hodnotu alebo úpravu zrušte klávesom Esc.</value>
   </data>
   <data name="FMain_Count_Errors" xml:space="preserve">
     <value>chyba|chyby|chýb</value>
-  </data>
-  <data name="FMain_Count_Warnings" xml:space="preserve">
-    <value>upozornenie|upozornenia|upozornení</value>
-  </data>
-  <data name="FMain_Count_Infos" xml:space="preserve">
-    <value>správa|správy|správ</value>
   </data>
   <data name="Action_SoundData" xml:space="preserve">
     <value>Zmena dát o zvuku</value>
